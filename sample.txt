@@ -1,1 +1,2 @@
 "Hello World - Git Practical Experiment 2" 
+"This is a new feature update." 
